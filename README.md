@@ -124,7 +124,21 @@ Project: [`projects/07_authorship_attribution/`](projects/07_authorship_attribut
 
 Project: [`projects/10_hr_analytics_sql/`](projects/10_hr_analytics_sql/)
 
+### 7. Antifraud AI — Fraud Detection with XAI and LLM
+
+**Area:** Applied ML · Explainable AI · ML Engineering  
+**Tools:** Python, scikit-learn, ExtraTrees, TreeSHAP, FastAPI, Pydantic, Prometheus, Pytest
+
+- Built an educational transaction-risk API using synthetic data.
+- Implemented ExtraTrees v4, TreeSHAP explanations, and an optional LLM layer with a local fallback.
+- Designed a ReAct-based fraud-analyst assistant architecture from course webinar 14; the autonomous agent itself is not implemented.
+- Test results: PR-AUC = **0.237**, ROC-AUC = **0.697**. These results do not establish performance on real banking data.
+
+Project: [`projects/11_antifraud_ai/`](projects/11_antifraud_ai/) · [Project README](projects/11_antifraud_ai/README.md)
+
 ## All Projects
+
+The repository contains 11 applied and educational projects.
 
 | # | Project | Focus | Code / Details |
 |---:|---|---|---|
@@ -138,6 +152,7 @@ Project: [`projects/10_hr_analytics_sql/`](projects/10_hr_analytics_sql/)
 | 08 | Financial Price Direction Prediction | OHLCV, binary classification, time-series CV | [Project](projects/08_price_direction/) · [Colab](https://colab.research.google.com/drive/1DsQn-OnVZa8gE4AQB_5nznn45KgdhXxO) |
 | 09 | Delhi Temperature Forecasting | Time series, statistical and ML models | [Project](projects/09_delhi_temperature/) · [Colab](https://colab.research.google.com/drive/1xYQmNzH5UFD2ZAxfF8VdweLd3cStbBzO) |
 | 10 | HR Analytics SQL | PostgreSQL, window functions, views, salary history | [Project](projects/10_hr_analytics_sql/) |
+| 11 | Antifraud AI | ExtraTrees, TreeSHAP, FastAPI, LLM | [Project](projects/11_antifraud_ai/) |
 
 ### Selected additional results
 

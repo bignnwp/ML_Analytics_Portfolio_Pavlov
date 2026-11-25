@@ -124,7 +124,21 @@
 
 Проект: [`projects/10_hr_analytics_sql/`](projects/10_hr_analytics_sql/)
 
+### 7. Antifraud AI — обнаружение подозрительных транзакций с XAI и LLM
+
+**Направление:** Applied ML · Explainable AI · ML Engineering  
+**Инструменты:** Python, scikit-learn, ExtraTrees, TreeSHAP, FastAPI, Pydantic, Prometheus, Pytest
+
+- Разработан учебный API-сервис оценки риска транзакций на синтетических данных.
+- Реализованы ExtraTrees v4, TreeSHAP-объяснения и необязательный LLM-слой с локальным fallback.
+- Описана архитектура ассистента аналитика по ReAct на основе вебинара №14; автономный агент пока не реализован.
+- На тестовой выборке получены PR-AUC = **0.237** и ROC-AUC = **0.697**; результаты не переносятся на реальные банковские данные.
+
+Проект: [`projects/11_antifraud_ai/`](projects/11_antifraud_ai/) · [README проекта](projects/11_antifraud_ai/README.ru.md)
+
 ## Все проекты
+
+В репозитории собраны 11 учебных и прикладных проектов.
 
 | № | Проект | Направление | Код / описание |
 |---:|---|---|---|
@@ -138,6 +152,7 @@
 | 08 | Прогнозирование направления цены | OHLCV, бинарная классификация, time-series CV | [Проект](projects/08_price_direction/) · [Colab](https://colab.research.google.com/drive/1DsQn-OnVZa8gE4AQB_5nznn45KgdhXxO) |
 | 09 | Прогнозирование температуры в Дели | Временные ряды, статистические и ML-модели | [Проект](projects/09_delhi_temperature/) · [Colab](https://colab.research.google.com/drive/1xYQmNzH5UFD2ZAxfF8VdweLd3cStbBzO) |
 | 10 | HR Analytics SQL | PostgreSQL, оконные функции, представления, история окладов | [Проект](projects/10_hr_analytics_sql/) |
+| 11 | Antifraud AI | ExtraTrees, TreeSHAP, FastAPI, LLM | [Проект](projects/11_antifraud_ai/) |
 
 ### Дополнительные результаты
 

@@ -1,0 +1,30 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+artifacts/
+mlruns/
+mlartifacts/
+*.joblib
+*.cbm
+*.csv
+!tests/fixtures/*.csv
+data/
+four_model_comparison.json
+data_quality_and_drift.json
+
+# Secrets, model binaries and local experiment stores
+.env
+.env.*
+!.env.example
+mlruns/
+*.cbm
+*.joblib
+
+# The vetted educational v3 archive is deliberately versioned once in GitHub.
+!catboost-v3-artifact.zip
+
+!blend-v3-artifact.zip
