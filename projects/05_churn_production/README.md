@@ -78,6 +78,10 @@ The source repository includes:
 - **BPMN diagrams** — describe the model lifecycle, including data preparation, feature engineering, training, evaluation, review, deployment, monitoring and retraining;
 - **API documentation** — generated from the FastAPI / OpenAPI schema and available through Swagger UI at `/docs` when the service is running.
 
+In this portfolio folder:
+
+- **[Evidently AI Deep Dive presentation](docs/Evidently_AI_Deep_Dive.pptx)** — visual overview of Data Drift detection, statistical tests, Prometheus metrics and alert rules used in the monitoring assignment.
+
 ## Source code and configuration
 
 The implementation is maintained in a separate repository and is not duplicated in this portfolio folder:
@@ -97,10 +101,12 @@ Refer to the source repository for the current implementation, API contract, dep
 ```text
 05_churn_production/
 ├── README.md
-└── README.ru.md
+├── README.ru.md
+└── docs/
+    └── Evidently_AI_Deep_Dive.pptx
 ```
 
-This folder is the bilingual entry point to the standalone production implementation; application code and configuration are maintained in the linked repository.
+This folder is the bilingual entry point to the standalone production implementation; application code and configuration are maintained in the linked repository. A short visual walkthrough of the Evidently monitoring loop is available in `docs/Evidently_AI_Deep_Dive.pptx`.
 
 ## What this project demonstrates
 
@@ -112,3 +118,4 @@ This folder is the bilingual entry point to the standalone production implementa
 - Automating quality gates and container builds with GitHub Actions.
 - Packaging and deploying an API using Docker and Kubernetes manifests.
 - Documenting the model and its lifecycle with a Model Card and BPMN.
+- Monitoring data drift with Evidently and exporting quality metrics to Prometheus.
