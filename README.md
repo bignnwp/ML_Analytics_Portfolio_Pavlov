@@ -36,7 +36,7 @@ I build applied data science and machine learning projects, covering exploratory
 | Computer Vision | YOLOv8, OpenCV, ByteTrack |
 | NLP | TF-IDF, character n-grams, LinearSVC |
 | Visualization and BI | Matplotlib, Seaborn, Plotly, Power BI |
-| ML Engineering | FastAPI, Docker, Pytest |
+| ML Engineering / MLOps | FastAPI, Docker, Kubernetes, GitHub Actions, Evidently, Prometheus, Pytest |
 | Workflow | Git, Jupyter, Google Colab |
 
 ## Featured Projects
@@ -80,12 +80,13 @@ Project: [`projects/06_vehicle_tracking/`](projects/06_vehicle_tracking/) · [Go
 ### 4. Production-Oriented Customer Churn Service
 
 **Area:** ML Engineering / MLOps  
-**Tools:** Python, scikit-learn / XGBoost, FastAPI, Docker, Pytest
+**Tools:** Python, scikit-learn, FastAPI, Docker, Kubernetes, GitHub Actions, Evidently, Prometheus, Pytest
 
-- Packaged a trained churn model for inference.
-- Exposed predictions through a FastAPI REST service.
-- Added automated tests and Docker-based execution.
-- Kept the implementation in a separate repository to make the service independently reviewable.
+- Packaged the bank customer-churn model as a maintainable Python service: training and inference are separated, and predictions are exposed through a FastAPI REST API.
+- Added automated tests, code-quality checks and CI with GitHub Actions; prepared Docker and Kubernetes deployment configurations.
+- Implemented a monitoring workflow with Evidently to detect data drift and assess changes in the data and target distributions.
+- Added a fairness assessment by the `sex` attribute and exported the F1 metric to Prometheus with alert rules.
+- Included a separate monitoring exercise based on the German Credit (`credit-g`) dataset: it simulates an age shift of +5 years and a change in target-class distribution. This experiment demonstrates the monitoring components and is distinct from the bank churn model's training dataset and inference pipeline.
 
 [Open the production repository](https://github.com/bignnwp/churn_ml_production) · Project notes: [`projects/05_churn_production/`](projects/05_churn_production/)
 
@@ -146,7 +147,7 @@ The repository contains 11 applied and educational projects.
 | 02 | Moscow Apartment Price EDA | Data cleaning, exploratory analysis, price per m² | [Project](projects/02_moscow_flats/) · [Colab](https://colab.research.google.com/drive/1XDvNfTG9iemcfQMTIgv5-kosJW-uY8n_?usp=sharing) |
 | 03 | Heart Disease Prediction | Classification, model evaluation, SHAP | [Project](projects/03_heart_disease/) · [Colab](https://colab.research.google.com/drive/1BK5wZVz1gSiwCjOp_dZ-dzG_UmwDS47D) |
 | 04 | Supermarket Sales Analysis | Power BI, hypothesis testing, effect sizes | [Project](projects/04_supermarket_analysis/) |
-| 05 | Production Churn Prediction Service | FastAPI, Docker, Pytest | [Project](projects/05_churn_production/) · [Repository](https://github.com/bignnwp/churn_ml_production) |
+| 05 | Production Churn Prediction Service | FastAPI, Docker, Kubernetes, CI, Evidently, Prometheus | [Project](projects/05_churn_production/) · [Repository](https://github.com/bignnwp/churn_ml_production) |
 | 06 | Vehicle Tracking | YOLOv8, ByteTrack, OpenCV | [Project](projects/06_vehicle_tracking/) · [Colab](https://colab.research.google.com/drive/1RSpXRFbK59RMsZOWblsOnoqfbBILgCQP) |
 | 07 | Authorship Attribution | NLP, TF-IDF, character n-grams | [Project](projects/07_authorship_attribution/) · [Colab](https://colab.research.google.com/drive/1I6CeNTaHwFCc4JJNfxrU_KRRlbilzE-1) |
 | 08 | Financial Price Direction Prediction | OHLCV, binary classification, time-series CV | [Project](projects/08_price_direction/) · [Colab](https://colab.research.google.com/drive/1DsQn-OnVZa8gE4AQB_5nznn45KgdhXxO) |
