@@ -88,7 +88,7 @@ Project: [`projects/06_vehicle_tracking/`](projects/06_vehicle_tracking/) · [Go
 - Added a fairness assessment by the `sex` attribute and exported the F1 metric to Prometheus with alert rules.
 - Included a separate monitoring exercise based on the German Credit (`credit-g`) dataset: it simulates an age shift of +5 years and a change in target-class distribution. This experiment demonstrates the monitoring components and is distinct from the bank churn model's training dataset and inference pipeline.
 
-[Open the production repository](https://github.com/bignnwp/churn_ml_production) · Project notes: [`projects/05_churn_production/`](projects/05_churn_production/)
+[Open the production repository](https://github.com/bignnwp/churn_ml_production) · Project notes: [`projects/05_churn_production/`](projects/05_churn_production/) · [Evidently presentation](projects/05_churn_production/docs/Evidently_AI_Deep_Dive.pptx)
 
 ### 5. Delhi Daily Temperature Forecasting
 
@@ -147,7 +147,7 @@ The repository contains 11 applied and educational projects.
 | 02 | Moscow Apartment Price EDA | Data cleaning, exploratory analysis, price per m² | [Project](projects/02_moscow_flats/) · [Colab](https://colab.research.google.com/drive/1XDvNfTG9iemcfQMTIgv5-kosJW-uY8n_?usp=sharing) |
 | 03 | Heart Disease Prediction | Classification, model evaluation, SHAP | [Project](projects/03_heart_disease/) · [Colab](https://colab.research.google.com/drive/1BK5wZVz1gSiwCjOp_dZ-dzG_UmwDS47D) |
 | 04 | Supermarket Sales Analysis | Power BI, hypothesis testing, effect sizes | [Project](projects/04_supermarket_analysis/) |
-| 05 | Production Churn Prediction Service | FastAPI, Docker, Kubernetes, CI, Evidently, Prometheus | [Project](projects/05_churn_production/) · [Repository](https://github.com/bignnwp/churn_ml_production) |
+| 05 | Production Churn Prediction Service | FastAPI, Docker, Kubernetes, CI, Evidently, Prometheus | [Project](projects/05_churn_production/) · [Repository](https://github.com/bignnwp/churn_ml_production) · [Presentation](projects/05_churn_production/docs/Evidently_AI_Deep_Dive.pptx) |
 | 06 | Vehicle Tracking | YOLOv8, ByteTrack, OpenCV | [Project](projects/06_vehicle_tracking/) · [Colab](https://colab.research.google.com/drive/1RSpXRFbK59RMsZOWblsOnoqfbBILgCQP) |
 | 07 | Authorship Attribution | NLP, TF-IDF, character n-grams | [Project](projects/07_authorship_attribution/) · [Colab](https://colab.research.google.com/drive/1I6CeNTaHwFCc4JJNfxrU_KRRlbilzE-1) |
 | 08 | Financial Price Direction Prediction | OHLCV, binary classification, time-series CV | [Project](projects/08_price_direction/) · [Colab](https://colab.research.google.com/drive/1DsQn-OnVZa8gE4AQB_5nznn45KgdhXxO) |
@@ -178,6 +178,7 @@ The repository contains 11 applied and educational projects.
     ├── 03_heart_disease/
     ├── 04_supermarket_analysis/
     ├── 05_churn_production/
+    │   └── docs/Evidently_AI_Deep_Dive.pptx
     ├── 06_vehicle_tracking/
     ├── 07_authorship_attribution/
     ├── 08_price_direction/

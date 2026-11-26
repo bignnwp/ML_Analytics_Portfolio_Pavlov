@@ -88,7 +88,7 @@
 - Добавлена оценка Fairness по атрибуту `sex`, а метрика F1 экспортируется в Prometheus; для мониторинга настроены правила алертов.
 - Дополнительно реализовано отдельное практическое упражнение на датасете German Credit (`credit-g`): симулируется сдвиг возраста на +5 лет и изменение распределения целевых классов. Этот эксперимент демонстрирует компоненты мониторинга и не подменяет датасет и модель основного сервиса прогнозирования банковского оттока.
 
-[Открыть production-репозиторий](https://github.com/bignnwp/churn_ml_production) · Описание: [`projects/05_churn_production/`](projects/05_churn_production/)
+[Открыть production-репозиторий](https://github.com/bignnwp/churn_ml_production) · Описание: [`projects/05_churn_production/`](projects/05_churn_production/) · [Презентация Evidently](projects/05_churn_production/docs/Evidently_AI_Deep_Dive.pptx)
 
 ### 5. Прогнозирование среднесуточной температуры в Дели
 
@@ -147,7 +147,7 @@
 | 02 | Анализ цен на квартиры в Москве | Очистка данных, EDA, цена за м² | [Проект](projects/02_moscow_flats/) · [Colab](https://colab.research.google.com/drive/1XDvNfTG9iemcfQMTIgv5-kosJW-uY8n_?usp=sharing) |
 | 03 | Прогнозирование сердечно-сосудистых заболеваний | Классификация, оценка моделей, SHAP | [Проект](projects/03_heart_disease/) · [Colab](https://colab.research.google.com/drive/1BK5wZVz1gSiwCjOp_dZ-dzG_UmwDS47D) |
 | 04 | Анализ продаж супермаркета | Power BI, проверка гипотез, размеры эффекта | [Проект](projects/04_supermarket_analysis/) |
-| 05 | Production-сервис прогнозирования оттока | FastAPI, Docker, Kubernetes, CI, Evidently, Prometheus | [Проект](projects/05_churn_production/) · [Репозиторий](https://github.com/bignnwp/churn_ml_production) |
+| 05 | Production-сервис прогнозирования оттока | FastAPI, Docker, Kubernetes, CI, Evidently, Prometheus | [Проект](projects/05_churn_production/) · [Репозиторий](https://github.com/bignnwp/churn_ml_production) · [Презентация](projects/05_churn_production/docs/Evidently_AI_Deep_Dive.pptx) |
 | 06 | Трекинг автомобилей | YOLOv8, ByteTrack, OpenCV | [Проект](projects/06_vehicle_tracking/) · [Colab](https://colab.research.google.com/drive/1RSpXRFbK59RMsZOWblsOnoqfbBILgCQP) |
 | 07 | Определение авторства текстов | NLP, TF-IDF, символьные n-граммы | [Проект](projects/07_authorship_attribution/) · [Colab](https://colab.research.google.com/drive/1I6CeNTaHwFCc4JJNfxrU_KRRlbilzE-1) |
 | 08 | Прогнозирование направления цены | OHLCV, бинарная классификация, time-series CV | [Проект](projects/08_price_direction/) · [Colab](https://colab.research.google.com/drive/1DsQn-OnVZa8gE4AQB_5nznn45KgdhXxO) |
@@ -178,6 +178,7 @@
     ├── 03_heart_disease/
     ├── 04_supermarket_analysis/
     ├── 05_churn_production/
+    │   └── docs/Evidently_AI_Deep_Dive.pptx
     ├── 06_vehicle_tracking/
     ├── 07_authorship_attribution/
     ├── 08_price_direction/
