@@ -1,0 +1,13 @@
+retail_analytics:
+  target: local
+  outputs:
+    local:
+      type: postgres
+      host: localhost
+      user: "{{ env_var('POSTGRES_USER', 'retail_user') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD', 'retail_local_only') }}"
+      port: 5432
+      dbname: "{{ env_var('POSTGRES_DB', 'retail_analytics') }}"
+      schema: staging
+      threads: 4
+      connect_timeout: 10

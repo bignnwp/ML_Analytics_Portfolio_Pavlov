@@ -1,0 +1,4 @@
+# dbt 1.11 with PostgreSQL adapter
+dbt-core>=1.11,<1.12
+dbt-postgres>=1.11,<1.12
+psycopg[binary]>=3.2,<4

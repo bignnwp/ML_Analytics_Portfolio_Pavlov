@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_sales_lines
+    description: "Подготовленные строки заказов; зерно — одна товарная позиция заказа."
+    columns:
+      - name: order_line_id
+        data_tests: [not_null, unique]
+      - name: order_id
+        data_tests: [not_null]
+      - name: order_date
+        data_tests: [not_null]
+      - name: quantity
+        data_tests:
+          - not_null
+      - name: discount_pct
+        data_tests:
+          - not_null

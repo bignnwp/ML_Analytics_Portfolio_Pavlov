@@ -1,0 +1,56 @@
+{
+  "name": "RetailFlow Midnight",
+  "dataColors": [
+    "#39C6B3",
+    "#6DA9FF",
+    "#F0BB62",
+    "#B48CF2",
+    "#FA7F83",
+    "#7DD3FC",
+    "#A3D977",
+    "#F29F76"
+  ],
+  "background": "#0B1220",
+  "foreground": "#EDF4FC",
+  "tableAccent": "#39C6B3",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#EDF4FC"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#111C2E"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#24364D"
+              }
+            },
+            "radius": 8
+          }
+        ]
+      }
+    }
+  }
+}

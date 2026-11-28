@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: mart_sales_daily
+    description: "Продажи по дате, магазину и товарной категории."
+    columns:
+      - name: date_key
+        data_tests: [not_null]
+      - name: store_id
+        data_tests: [not_null]
+      - name: category
+        data_tests: [not_null]
+      - name: net_sales
+        data_tests: [not_null]
+  - name: mart_customer_360
+    description: "Одна запись на клиента с историческими метриками и сегментами."
+    columns:
+      - name: customer_id
+        data_tests: [not_null, unique]
+      - name: lifetime_orders
+        data_tests: [not_null]
+      - name: lifetime_net_sales
+        data_tests: [not_null]
+  - name: mart_product_performance
+    description: "Одна запись на товар с метриками продаж и вкладом в категорию."
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+      - name: net_sales
+        data_tests: [not_null]
+  - name: mart_store_monthly
+    description: "Месячные показатели магазинов."
+    columns:
+      - name: month_start
+        data_tests: [not_null]
+      - name: store_id
+        data_tests: [not_null]
+      - name: net_sales
+        data_tests: [not_null]

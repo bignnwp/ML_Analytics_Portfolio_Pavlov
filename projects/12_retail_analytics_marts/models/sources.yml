@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Сырой слой: выгрузка строк заказов из учебной розничной системы."
+    tables:
+      - name: sales_lines
+        description: "Одна запись соответствует одной товарной позиции в заказе."
+        columns:
+          - name: order_line_id
+            data_tests:
+              - not_null
+              - unique
+          - name: order_id
+            data_tests:
+              - not_null
+          - name: order_ts
+            data_tests:
+              - not_null
+          - name: quantity
+            data_tests:
+              - not_null

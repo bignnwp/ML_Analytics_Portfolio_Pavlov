@@ -1,0 +1,40 @@
+{
+  "dataset": {
+    "fact_rows": 22968,
+    "orders": 8000,
+    "customers": 1199,
+    "products": 120,
+    "stores": 8,
+    "date_min": "2025-01-01",
+    "date_max": "2026-06-30"
+  },
+  "financial_totals_rub": {
+    "gross_sales": 9619917.8,
+    "discount_amount": 353829.04,
+    "net_sales": 9266088.76,
+    "cost_amount": 6239047.36,
+    "gross_profit": 3027041.4,
+    "gross_margin_pct": 32.67,
+    "average_order_value": 1158.26
+  },
+  "data_quality": {
+    "unique_order_line_id": true,
+    "no_negative_quantity": true,
+    "discount_bounds_valid": true,
+    "net_sales_reconciliation_mismatched_rows": 0,
+    "gross_profit_reconciliation_mismatched_rows": 0
+  },
+  "verified_dbt_build": {
+    "pass": 73,
+    "warn": 0,
+    "error": 0,
+    "skip": 0,
+    "total": 73
+  },
+  "mart_row_counts": {
+    "mart_sales_daily": 15259,
+    "mart_customer_360": 1199,
+    "mart_product_performance": 120,
+    "mart_store_monthly": 144
+  }
+}

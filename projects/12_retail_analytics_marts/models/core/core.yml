@@ -1,0 +1,71 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: "Календарное измерение."
+    columns:
+      - name: date_key
+        data_tests: [not_null, unique]
+      - name: date_day
+        data_tests: [not_null, unique]
+  - name: dim_customer
+    description: "Клиентское измерение."
+    columns:
+      - name: customer_id
+        data_tests: [not_null, unique]
+  - name: dim_product
+    description: "Товарное измерение."
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+  - name: dim_store
+    description: "Измерение торговых точек."
+    columns:
+      - name: store_id
+        data_tests: [not_null, unique]
+  - name: dim_payment_method
+    description: "Измерение способов оплаты."
+    columns:
+      - name: payment_method_key
+        data_tests: [not_null, unique]
+  - name: fct_sales
+    description: "Факт продаж с детализацией до товарной позиции заказа."
+    columns:
+      - name: order_line_id
+        data_tests: [not_null, unique]
+      - name: order_id
+        data_tests: [not_null]
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customer')
+              field: customer_id
+      - name: product_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_product')
+              field: product_id
+      - name: store_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_store')
+              field: store_id
+      - name: payment_method_key
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_payment_method')
+              field: payment_method_key
+      - name: quantity
+        data_tests: [not_null]
+      - name: net_sales
+        data_tests: [not_null]

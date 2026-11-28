@@ -1,0 +1,38 @@
+name: dbt quality checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16.16-alpine
+        env:
+          POSTGRES_DB: retail_analytics
+          POSTGRES_USER: retail_user
+          POSTGRES_PASSWORD: retail_local_only
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U retail_user -d retail_analytics"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Create raw schema
+        run: python scripts/init_db.py
+      - name: Generate synthetic dataset
+        run: python scripts/generate_data.py
+      - name: Load dataset
+        run: python scripts/load_data.py
+      - name: Build models and run tests
+        run: dbt build --project-dir . --profiles-dir profiles

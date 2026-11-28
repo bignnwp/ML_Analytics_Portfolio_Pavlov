@@ -1,0 +1,65 @@
+// RetailFlow — DAX measures
+// Fact table: 'fct_sales'; date dimension: 'dim_date'.
+// Use numeric measures in visuals/calculations. Display measures return text.
+
+Gross Sales = SUM('fct_sales'[gross_sales])
+Discount Amount = SUM('fct_sales'[discount_amount])
+Net Sales = SUM('fct_sales'[net_sales])
+Cost Amount = SUM('fct_sales'[cost_amount])
+Gross Profit = SUM('fct_sales'[gross_profit])
+Gross Margin % = DIVIDE([Gross Profit], [Net Sales], 0)
+Orders = DISTINCTCOUNT('fct_sales'[order_id])
+Order Lines = COUNTROWS('fct_sales')
+Units Sold = SUM('fct_sales'[quantity])
+Unique Customers = DISTINCTCOUNT('fct_sales'[customer_id])
+Unique Products = DISTINCTCOUNT('fct_sales'[product_id])
+Average Order Value = DIVIDE([Net Sales], [Orders], 0)
+Average Discount % = DIVIDE([Discount Amount], [Gross Sales], 0)
+
+Sales Previous Year =
+CALCULATE(
+    [Net Sales],
+    SAMEPERIODLASTYEAR('dim_date'[date_day])
+)
+
+Sales YoY % =
+DIVIDE(
+    [Net Sales] - [Sales Previous Year],
+    [Sales Previous Year]
+)
+
+Profit Previous Year =
+CALCULATE(
+    [Gross Profit],
+    SAMEPERIODLASTYEAR('dim_date'[date_day])
+)
+
+Profit YoY % =
+DIVIDE(
+    [Gross Profit] - [Profit Previous Year],
+    [Profit Previous Year]
+)
+
+Repeat Customers =
+COUNTROWS(
+    FILTER(
+        VALUES('fct_sales'[customer_id]),
+        CALCULATE(DISTINCTCOUNT('fct_sales'[order_id])) > 1
+    )
+)
+
+Repeat Customer Share % = DIVIDE([Repeat Customers], [Unique Customers], 0)
+Revenue per Customer = DIVIDE([Net Sales], [Unique Customers], 0)
+
+// Display-only card measures (FORMAT returns text).
+Net Sales Display = FORMAT([Net Sales], "#,##0.00 ₽", "ru-RU")
+Gross Profit Display = FORMAT([Gross Profit], "#,##0.00 ₽", "ru-RU")
+Gross Sales Display = FORMAT([Gross Sales], "#,##0.00 ₽", "ru-RU")
+Discount Amount Display = FORMAT([Discount Amount], "#,##0.00 ₽", "ru-RU")
+Cost Amount Display = FORMAT([Cost Amount], "#,##0.00 ₽", "ru-RU")
+Average Order Value Display = FORMAT([Average Order Value], "#,##0.00 ₽", "ru-RU")
+Orders Display = FORMAT([Orders], "#,##0", "ru-RU")
+Order Lines Display = FORMAT([Order Lines], "#,##0", "ru-RU")
+Units Sold Display = FORMAT([Units Sold], "#,##0", "ru-RU")
+Unique Customers Display = FORMAT([Unique Customers], "#,##0", "ru-RU")
+Unique Products Display = FORMAT([Unique Products], "#,##0", "ru-RU")
