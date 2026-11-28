@@ -28,7 +28,7 @@ I build applied data science and machine learning projects, covering exploratory
 
 | Area | Tools and methods |
 |---|---|
-| Programming and data | Python, Pandas, NumPy, SciPy, SQL, PostgreSQL |
+| Programming and data | Python, Pandas, NumPy, SciPy, SQL, PostgreSQL, dbt |
 | Machine Learning | scikit-learn, XGBoost, LightGBM, CatBoost, imbalanced-learn |
 | Model interpretation | SHAP, feature importance, classification reports |
 | Statistics | Welch's t-test, chi-square test, effect sizes, multiple-testing correction |
@@ -36,6 +36,7 @@ I build applied data science and machine learning projects, covering exploratory
 | Computer Vision | YOLOv8, OpenCV, ByteTrack |
 | NLP | TF-IDF, character n-grams, LinearSVC |
 | Visualization and BI | Matplotlib, Seaborn, Plotly, Power BI |
+| Analytics Engineering | SQL, PostgreSQL, dbt Core, data marts, data quality tests |
 | ML Engineering / MLOps | FastAPI, Docker, Kubernetes, GitHub Actions, Evidently, Prometheus, Pytest |
 | Workflow | Git, Jupyter, Google Colab |
 
@@ -137,9 +138,22 @@ Project: [`projects/10_hr_analytics_sql/`](projects/10_hr_analytics_sql/)
 
 Project: [`projects/11_antifraud_ai/`](projects/11_antifraud_ai/) · [Project README](projects/11_antifraud_ai/README.md)
 
+### 8. Retail Analytics Marts — Retail Data Warehouse and BI
+
+**Area:** Analytics Engineering · Data Engineering · Business Intelligence  
+**Tools:** PostgreSQL 16, dbt Core 1.11, Docker Compose, Python, SQL, Power BI, DAX
+
+- Built an end-to-end analytical pipeline with layered data models: raw → staging → core → marts.
+- Developed 13 dbt models, including fact and dimension tables and four business-facing marts: daily sales, customer 360, product performance, and monthly store performance.
+- Added 60 dbt tests; the final build completed with **73 PASS, 0 WARN, 0 ERROR**.
+- Reconciled financial metrics at row level and validated the Power BI model and cross-filtering between dimensions and marts.
+- Prepared an interactive Power BI report and dbt documentation with a model DAG.
+
+Project: [`projects/12_retail_analytics_marts/`](projects/12_retail_analytics_marts/) · [Project README](projects/12_retail_analytics_marts/README.md)
+
 ## All Projects
 
-The repository contains 11 applied and educational projects.
+The repository contains 12 applied and educational projects.
 
 | # | Project | Focus | Code / Details |
 |---:|---|---|---|
@@ -154,6 +168,7 @@ The repository contains 11 applied and educational projects.
 | 09 | Delhi Temperature Forecasting | Time series, statistical and ML models | [Project](projects/09_delhi_temperature/) · [Colab](https://colab.research.google.com/drive/1xYQmNzH5UFD2ZAxfF8VdweLd3cStbBzO) |
 | 10 | HR Analytics SQL | PostgreSQL, window functions, views, salary history | [Project](projects/10_hr_analytics_sql/) |
 | 11 | Antifraud AI | ExtraTrees, TreeSHAP, FastAPI, LLM | [Project](projects/11_antifraud_ai/) |
+| 12 | Retail Analytics Marts | PostgreSQL, dbt, Docker, Power BI, data quality tests | [Project](projects/12_retail_analytics_marts/) |
 
 ### Selected additional results
 
@@ -183,7 +198,9 @@ The repository contains 11 applied and educational projects.
     ├── 07_authorship_attribution/
     ├── 08_price_direction/
     ├── 09_delhi_temperature/
-    └── 10_hr_analytics_sql/
+    ├── 10_hr_analytics_sql/
+    ├── 11_antifraud_ai/
+    └── 12_retail_analytics_marts/
 ```
 
 ## How to Explore the Projects
