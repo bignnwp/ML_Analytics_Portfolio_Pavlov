@@ -28,7 +28,7 @@
 
 | Направление | Инструменты и методы |
 |---|---|
-| Programming and data | Python, Pandas, NumPy, SciPy, SQL, PostgreSQL |
+| Programming and data | Python, Pandas, NumPy, SciPy, SQL, PostgreSQL, dbt |
 | Machine Learning | scikit-learn, XGBoost, LightGBM, CatBoost, imbalanced-learn |
 | Интерпретация моделей | SHAP, важность признаков, classification report |
 | Статистика | t-тест Уэлча, χ²-тест, размеры эффекта, поправка на множественные сравнения |
@@ -36,6 +36,7 @@
 | Компьютерное зрение | YOLOv8, OpenCV, ByteTrack |
 | NLP | TF-IDF, символьные n-граммы, LinearSVC |
 | Визуализация и BI | Matplotlib, Seaborn, Plotly, Power BI |
+| Analytics Engineering | SQL, PostgreSQL, dbt Core, аналитические витрины, тесты качества данных |
 | ML Engineering / MLOps | FastAPI, Docker, Kubernetes, GitHub Actions, Evidently, Prometheus, Pytest |
 | Инструменты | Git, Jupyter, Google Colab |
 
@@ -137,9 +138,22 @@
 
 Проект: [`projects/11_antifraud_ai/`](projects/11_antifraud_ai/) · [README проекта](projects/11_antifraud_ai/README.ru.md)
 
+### 8. Retail Analytics Marts — аналитическое хранилище и BI для розничной торговли
+
+**Направление:** Analytics Engineering · Data Engineering · Business Intelligence  
+**Инструменты:** PostgreSQL 16, dbt Core 1.11, Docker Compose, Python, SQL, Power BI, DAX
+
+- Построен сквозной аналитический конвейер со слоями raw → staging → core → marts.
+- Разработаны 13 dbt-моделей: факты, измерения и четыре бизнес-витрины — ежедневные продажи, Customer 360, эффективность товаров и месячные показатели магазинов.
+- Добавлено 60 dbt-тестов; итоговая сборка завершилась результатом **73 PASS, 0 WARN, 0 ERROR**.
+- Выполнена построчная сверка финансовых показателей и проверка модели Power BI и взаимодействия фильтров между измерениями и витринами.
+- Подготовлены интерактивный отчёт Power BI и документация dbt с графом зависимостей моделей.
+
+Проект: [`projects/12_retail_analytics_marts/`](projects/12_retail_analytics_marts/) · [README проекта](projects/12_retail_analytics_marts/README.md)
+
 ## Все проекты
 
-В репозитории собраны 11 учебных и прикладных проектов.
+В репозитории собраны 12 учебных и прикладных проектов.
 
 | № | Проект | Направление | Код / описание |
 |---:|---|---|---|
@@ -154,6 +168,7 @@
 | 09 | Прогнозирование температуры в Дели | Временные ряды, статистические и ML-модели | [Проект](projects/09_delhi_temperature/) · [Colab](https://colab.research.google.com/drive/1xYQmNzH5UFD2ZAxfF8VdweLd3cStbBzO) |
 | 10 | HR Analytics SQL | PostgreSQL, оконные функции, представления, история окладов | [Проект](projects/10_hr_analytics_sql/) |
 | 11 | Antifraud AI | ExtraTrees, TreeSHAP, FastAPI, LLM | [Проект](projects/11_antifraud_ai/) |
+| 12 | Retail Analytics Marts | PostgreSQL, dbt, Docker, Power BI, тесты качества данных | [Проект](projects/12_retail_analytics_marts/) |
 
 ### Дополнительные результаты
 
@@ -183,7 +198,9 @@
     ├── 07_authorship_attribution/
     ├── 08_price_direction/
     ├── 09_delhi_temperature/
-    └── 10_hr_analytics_sql/
+    ├── 10_hr_analytics_sql/
+    ├── 11_antifraud_ai/
+    └── 12_retail_analytics_marts/
 ```
 
 ## Как изучить и запустить проекты
