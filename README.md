@@ -253,4 +253,4 @@ Improving in-repository notebook coverage and adding pinned environment files (`
 
 - **Email:** spavlov117@gmail.com
 - **GitHub:** [bignnwp](https://github.com/bignnwp)
-- **Resume:** [View CV](https://disk.yandex.ru/i/KnVmwmX-ape9kQ)
+- **Resume:** [View CV](https://disk.yandex.ru/i/dq2A0G6KmgggUg)
